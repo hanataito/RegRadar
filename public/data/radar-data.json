@@ -1,0 +1,807 @@
+{
+  "lastSynced": "2026-12-05T13:54:50.013Z",
+  "sourcesChecked": 3,
+  "entries": [
+    {
+      "id": "cn-pipl-cross-border",
+      "date": "2026-11-29",
+      "jurisdiction": "CN",
+      "regulator": "CAC",
+      "domain": "Data",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "Critical",
+      "provenance": "Official Regulator",
+      "title": "Personal Information Protection Law: processing and transfer controls",
+      "summary": "China’s PIPL establishes obligations for personal information processors, including lawful processing, individual rights and cross-border transfer mechanisms.",
+      "whyItMatters": "Localise data inventories and transfer assessments; confirm the applicable mechanism before exporting policyholder or employee information.",
+      "sourceUrl": "https://www.gov.cn/xinwen/2021-08/20/content_5632486.htm",
+      "functions": [
+        "IT/Sec",
+        "Compliance",
+        "Claims",
+        "Underwriting"
+      ],
+      "controls": [
+        "ISO/IEC 27001:2022",
+        "GDPR transfer safeguards"
+      ]
+    },
+    {
+      "id": "hk-ia-cyber-governance",
+      "date": "2026-11-28",
+      "jurisdiction": "HK",
+      "regulator": "IA",
+      "domain": "Cybersecurity",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "Cyber resilience remains a core insurance-sector governance priority",
+      "summary": "The IA’s supervisory framework expects insurers to maintain proportionate technology risk controls, incident response and board oversight.",
+      "whyItMatters": "Insurers should evidence ownership of cyber risk, tested response plans and timely escalation to senior management.",
+      "sourceUrl": "https://www.ia.org.hk/en/",
+      "functions": [
+        "IT/Sec",
+        "Compliance",
+        "Board"
+      ],
+      "controls": [
+        "NIST CSF 2.0: Govern, Respond",
+        "ISO/IEC 27001:2022"
+      ]
+    },
+    {
+      "id": "sg-mas-trm",
+      "date": "2026-11-28",
+      "jurisdiction": "SG",
+      "regulator": "MAS",
+      "domain": "Cybersecurity",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "Critical",
+      "provenance": "Official Regulator",
+      "title": "Technology Risk Management Guidelines: operational resilience",
+      "summary": "MAS Technology Risk Management Guidelines set supervisory expectations for governance, system security, cyber resilience and third-party risk.",
+      "whyItMatters": "Prioritise tested recovery, incident escalation and oversight of outsourced technology supporting critical insurance services.",
+      "sourceUrl": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+      "functions": [
+        "IT/Sec",
+        "Compliance",
+        "Board"
+      ],
+      "controls": [
+        "NIST CSF 2.0: Govern, Recover",
+        "ISO/IEC 27001:2022"
+      ]
+    },
+    {
+      "id": "th-pdpa-data",
+      "date": "2026-11-27",
+      "jurisdiction": "TH",
+      "regulator": "PDPC",
+      "domain": "Data",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "PDPA obligations for sensitive and insurance data",
+      "summary": "Thailand’s Personal Data Protection Act applies purpose limitation, security and data-subject rights obligations to personal data processing.",
+      "whyItMatters": "Review consent and lawful-basis records, sensitive health-data access and vendor processing across policy and claims journeys.",
+      "sourceUrl": "https://www.pdpc.or.th/",
+      "functions": [
+        "Compliance",
+        "Claims",
+        "Underwriting",
+        "IT/Sec"
+      ],
+      "controls": [
+        "ISO/IEC 27001:2022",
+        "GDPR privacy principles"
+      ]
+    },
+    {
+      "id": "my-bnm-rmit",
+      "date": "2026-11-26",
+      "jurisdiction": "MY",
+      "regulator": "BNM",
+      "domain": "Cybersecurity",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "Critical",
+      "provenance": "Official Regulator",
+      "title": "Risk Management in Technology (RMiT) policy requirements",
+      "summary": "BNM’s RMiT policy document establishes requirements for technology risk governance, cyber resilience and third-party arrangements in financial institutions.",
+      "whyItMatters": "Map critical systems and outsourced services to RMiT controls, with evidence of board oversight and recovery testing.",
+      "sourceUrl": "https://www.bnm.gov.my/financial-sector-policy-documents",
+      "functions": [
+        "IT/Sec",
+        "Compliance",
+        "Board"
+      ],
+      "controls": [
+        "NIST CSF 2.0: Govern, Recover",
+        "ISO/IEC 27001:2022"
+      ]
+    },
+    {
+      "id": "eu-dora",
+      "date": "2026-11-24",
+      "jurisdiction": "GLOBAL",
+      "regulator": "EU / EIOPA",
+      "domain": "Cybersecurity",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "DORA: digital operational resilience obligations in the EU",
+      "summary": "The Digital Operational Resilience Act applies to EU financial entities and formalises ICT risk, incident reporting, testing and third-party oversight.",
+      "whyItMatters": "Multinational insurers can reuse resilience evidence and supplier controls while checking local Asian requirements separately.",
+      "sourceUrl": "https://www.eiopa.europa.eu/digital-operational-resilience-act-dora_en",
+      "functions": [
+        "IT/Sec",
+        "Compliance",
+        "Board"
+      ],
+      "controls": [
+        "NIST CSF 2.0: Govern, Respond",
+        "ISO/IEC 27001:2022"
+      ],
+      "benchmarkMarkets": [
+        "HK",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "id": "cn-cac-cyber-law",
+      "date": "2026-11-20",
+      "jurisdiction": "CN",
+      "regulator": "CAC",
+      "domain": "Cybersecurity",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "Cybersecurity Law and network security obligations",
+      "summary": "China’s Cybersecurity Law underpins network operator security duties, incident response and protection of critical information infrastructure.",
+      "whyItMatters": "Confirm local operating entities understand applicable network security responsibilities and escalation requirements.",
+      "sourceUrl": "https://www.gov.cn/xinwen/2016-11/07/content_5129723.htm",
+      "functions": [
+        "IT/Sec",
+        "Compliance",
+        "Board"
+      ],
+      "controls": [
+        "NIST CSF 2.0: Govern, Protect, Respond",
+        "ISO/IEC 27001:2022"
+      ]
+    },
+    {
+      "id": "hk-pcpd-cross-border",
+      "date": "2026-11-19",
+      "jurisdiction": "HK",
+      "regulator": "PCPD",
+      "domain": "Data",
+      "lifecycle": "Best Practice Standard",
+      "severity": "Elevated",
+      "provenance": "Official Regulator",
+      "title": "Cross-border personal data transfers: safeguards and accountability",
+      "summary": "Hong Kong’s PDPO transfer restrictions and PCPD guidance make data handling safeguards and accountability central to regional operations.",
+      "whyItMatters": "Map transfers across group entities and vendors; confirm safeguards, notices and retention controls before moving policyholder data.",
+      "sourceUrl": "https://www.pcpd.org.hk/english/data_privacy_law/ordinance_at_a_Glance/ordinance.html",
+      "functions": [
+        "IT/Sec",
+        "Compliance",
+        "Claims"
+      ],
+      "controls": [
+        "ISO/IEC 27001:2022",
+        "GDPR transfer safeguards"
+      ]
+    },
+    {
+      "id": "sg-mas-cyber-hygiene",
+      "date": "2026-11-18",
+      "jurisdiction": "SG",
+      "regulator": "MAS",
+      "domain": "Cybersecurity",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "Cyber Hygiene Notice: essential security measures",
+      "summary": "MAS cyber hygiene requirements cover foundational controls such as secure configuration, privileged access, patching and malware protection.",
+      "whyItMatters": "Validate baseline controls against regulated systems and confirm ownership for remediation of material gaps.",
+      "sourceUrl": "https://www.mas.gov.sg/regulation/notices/notice-655-cyber-hygiene",
+      "functions": [
+        "IT/Sec",
+        "Compliance"
+      ],
+      "controls": [
+        "NIST CSF 2.0: Protect",
+        "ISO/IEC 27001:2022"
+      ]
+    },
+    {
+      "id": "th-oic-cyber",
+      "date": "2026-11-17",
+      "jurisdiction": "TH",
+      "regulator": "OIC",
+      "domain": "Cybersecurity",
+      "lifecycle": "Inspection / Enforcement Signal",
+      "severity": "Critical",
+      "provenance": "Official Regulator",
+      "title": "Insurance-sector IT risk and resilience supervision",
+      "summary": "OIC supervision of insurance-sector technology risk reinforces the need for sound control environments and readiness to respond to cyber incidents.",
+      "whyItMatters": "Exercise incident response and recovery plans for policy administration, customer channels and critical outsourced services.",
+      "sourceUrl": "https://www.oic.or.th/en",
+      "functions": [
+        "IT/Sec",
+        "Compliance",
+        "Board"
+      ],
+      "controls": [
+        "NIST CSF 2.0: Respond, Recover",
+        "ISO/IEC 27001:2022"
+      ]
+    },
+    {
+      "id": "my-jpdp-data",
+      "date": "2026-11-16",
+      "jurisdiction": "MY",
+      "regulator": "JPDP",
+      "domain": "Data",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "Personal Data Protection Act: processing and breach readiness",
+      "summary": "Malaysia’s PDPA and related guidance establish responsibilities for personal data users, including security and data subject protections.",
+      "whyItMatters": "Review customer notices, access controls, retention schedules and incident escalation for personal data held by the insurer.",
+      "sourceUrl": "https://www.pdp.gov.my/jpdpv2/en/akta-709/",
+      "functions": [
+        "Compliance",
+        "IT/Sec",
+        "Claims"
+      ],
+      "controls": [
+        "ISO/IEC 27001:2022",
+        "GDPR privacy principles"
+      ]
+    },
+    {
+      "id": "eu-ai-act",
+      "date": "2026-11-14",
+      "jurisdiction": "GLOBAL",
+      "regulator": "EU Commission",
+      "domain": "AI",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "EU AI Act: phased obligations and high-risk use cases",
+      "summary": "The EU AI Act introduces phased requirements for AI systems, including governance and risk controls for designated high-risk applications.",
+      "whyItMatters": "Use the Act as an influence signal for group model inventories and governance design; assess applicability by entity and use case.",
+      "sourceUrl": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "functions": [
+        "Underwriting",
+        "Claims",
+        "Compliance",
+        "Board"
+      ],
+      "controls": [
+        "NIST AI RMF",
+        "ISO/IEC 42001"
+      ],
+      "benchmarkMarkets": [
+        "HK",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "id": "cn-nfra-ai-risk",
+      "date": "2026-11-13",
+      "jurisdiction": "CN",
+      "regulator": "NFRA",
+      "domain": "AI",
+      "lifecycle": "Best Practice Standard",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "Financial-sector governance for algorithmic and AI use",
+      "summary": "Financial institutions should apply established risk governance and data protection controls to automated decision systems and customer-facing AI.",
+      "whyItMatters": "Keep model inventories, validation evidence and human escalation routes aligned with local financial-sector requirements.",
+      "sourceUrl": "https://www.nfra.gov.cn/english/",
+      "functions": [
+        "Underwriting",
+        "Claims",
+        "IT/Sec",
+        "Board"
+      ],
+      "controls": [
+        "NIST AI RMF",
+        "IAIS Application Paper on AI"
+      ]
+    },
+    {
+      "id": "hk-ia-ai-underwriting",
+      "date": "2026-11-12",
+      "jurisdiction": "HK",
+      "regulator": "IA",
+      "domain": "AI",
+      "lifecycle": "Best Practice Standard",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "Responsible AI use in insurance underwriting and claims",
+      "summary": "The IA’s sandbox and Insurtech work sit alongside established conduct duties; firms remain accountable for customer outcomes when deploying AI.",
+      "whyItMatters": "Maintain accountable human oversight, explainable decisions and controls against unfair outcomes in pricing and claims workflows.",
+      "sourceUrl": "https://www.ia.org.hk/en/infocenter/insurtech/insurtech.html",
+      "functions": [
+        "Underwriting",
+        "Claims",
+        "Compliance",
+        "Board"
+      ],
+      "controls": [
+        "NIST AI RMF",
+        "IAIS Application Paper on AI"
+      ]
+    },
+    {
+      "id": "sg-mas-feat",
+      "date": "2026-11-10",
+      "jurisdiction": "SG",
+      "regulator": "MAS",
+      "domain": "AI",
+      "lifecycle": "Best Practice Standard",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "FEAT principles for responsible financial-sector AI",
+      "summary": "MAS FEAT principles promote fairness, ethics, accountability and transparency when financial institutions use AI and data analytics.",
+      "whyItMatters": "Assess customer impact, explainability, human review and accountability for automated underwriting and claims decisions.",
+      "sourceUrl": "https://www.mas.gov.sg/development/fintech/fei-and-ai/feat",
+      "functions": [
+        "Underwriting",
+        "Claims",
+        "Compliance",
+        "Board"
+      ],
+      "controls": [
+        "NIST AI RMF",
+        "IAIS Application Paper on AI"
+      ]
+    },
+    {
+      "id": "th-oic-ai",
+      "date": "2026-11-09",
+      "jurisdiction": "TH",
+      "regulator": "OIC",
+      "domain": "AI",
+      "lifecycle": "Best Practice Standard",
+      "severity": "Elevated",
+      "provenance": "Official Regulator",
+      "title": "Governance of automated decisions in insurance",
+      "summary": "Insurers using analytics or AI should retain appropriate governance, data quality and customer safeguards as digital insurance adoption grows.",
+      "whyItMatters": "Document model purpose and validation, monitor outcomes and provide a clear route for human review of consequential decisions.",
+      "sourceUrl": "https://www.oic.or.th/en",
+      "functions": [
+        "Underwriting",
+        "Claims",
+        "Compliance",
+        "Board"
+      ],
+      "controls": [
+        "NIST AI RMF",
+        "IAIS Application Paper on AI"
+      ]
+    },
+    {
+      "id": "my-bnm-ai",
+      "date": "2026-11-08",
+      "jurisdiction": "MY",
+      "regulator": "BNM",
+      "domain": "AI",
+      "lifecycle": "Best Practice Standard",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "Responsible use of AI and model governance in financial services",
+      "summary": "BNM’s policy work on fair treatment and technology risk informs governance of models used in financial decision-making.",
+      "whyItMatters": "Keep model ownership, validation, outcome monitoring and explainability controls proportionate to customer and prudential impact.",
+      "sourceUrl": "https://www.bnm.gov.my/financial-sector-policy-documents",
+      "functions": [
+        "Underwriting",
+        "Claims",
+        "IT/Sec",
+        "Board"
+      ],
+      "controls": [
+        "NIST AI RMF",
+        "IAIS Application Paper on AI"
+      ]
+    },
+    {
+      "id": "us-naic-ai",
+      "date": "2026-11-07",
+      "jurisdiction": "GLOBAL",
+      "regulator": "NAIC",
+      "domain": "AI",
+      "lifecycle": "Best Practice Standard",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "NAIC model bulletin on insurers’ use of AI systems",
+      "summary": "The NAIC model bulletin describes expectations for governance of AI systems used by insurers, including controls over third parties.",
+      "whyItMatters": "A useful comparator for AI governance programmes addressing consumer impact, documentation and accountability across markets.",
+      "sourceUrl": "https://content.naic.org/article/naic-members-approve-model-bulletin-use-artificial-intelligence-insurers",
+      "functions": [
+        "Underwriting",
+        "Claims",
+        "Compliance",
+        "Board"
+      ],
+      "controls": [
+        "NIST AI RMF",
+        "IAIS Application Paper on AI"
+      ],
+      "benchmarkMarkets": [
+        "HK",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "id": "cn-nfra-aml",
+      "date": "2026-11-06",
+      "jurisdiction": "CN",
+      "regulator": "NFRA",
+      "domain": "AML",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "Risk-based customer due diligence and transaction monitoring",
+      "summary": "China’s financial-sector AML framework requires regulated entities to identify customers, monitor activity and report suspicious transactions.",
+      "whyItMatters": "Ensure insurance distribution and claims controls capture relevant customer, intermediary and payment risks.",
+      "sourceUrl": "https://www.nfra.gov.cn/english/",
+      "functions": [
+        "Compliance",
+        "Underwriting",
+        "Claims"
+      ],
+      "controls": [
+        "FATF Recommendations 10, 20"
+      ]
+    },
+    {
+      "id": "hk-jfiu-aml",
+      "date": "2026-11-04",
+      "jurisdiction": "HK",
+      "regulator": "JFIU",
+      "domain": "AML",
+      "lifecycle": "Inspection / Enforcement Signal",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "Suspicious transaction reporting and financial crime controls",
+      "summary": "JFIU reporting guidance reinforces the importance of timely, complete suspicious transaction reporting across relevant businesses.",
+      "whyItMatters": "Review escalation paths, staff awareness and record quality for suspicious activity involving insurance products.",
+      "sourceUrl": "https://www.jfiu.gov.hk/en/str.html",
+      "functions": [
+        "Compliance",
+        "Underwriting",
+        "Claims"
+      ],
+      "controls": [
+        "FATF Recommendations 20, 21"
+      ]
+    },
+    {
+      "id": "th-amlo-aml",
+      "date": "2026-11-03",
+      "jurisdiction": "TH",
+      "regulator": "AMLO",
+      "domain": "AML",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "Customer identification and suspicious transaction reporting",
+      "summary": "AMLO’s requirements cover customer identification, record keeping and reporting of suspicious transactions by designated businesses.",
+      "whyItMatters": "Ensure insurance-related customer and payment activity is screened, escalated and retained in line with applicable obligations.",
+      "sourceUrl": "https://www.amlo.go.th/index.php/en",
+      "functions": [
+        "Compliance",
+        "Underwriting",
+        "Claims"
+      ],
+      "controls": [
+        "FATF Recommendations 10, 20"
+      ]
+    },
+    {
+      "id": "feed-ea9ecc5119c8cf4ddfb8",
+      "date": "2026-11-02",
+      "jurisdiction": "GLOBAL",
+      "regulator": "NIST",
+      "domain": "Cybersecurity",
+      "lifecycle": "Best Practice Standard",
+      "severity": "Elevated",
+      "provenance": "Official Regulator",
+      "title": "Self-Employed? Solopreneur? NIST Has a Cybersecurity Guide Just for You",
+      "summary": "The guide is designed to help solopreneurs prioritize and implement a selection of actions from the NIST Cybersecurity Framework that would best help their businesses.",
+      "whyItMatters": "Assess applicability to local insurance entities, affected customer journeys and control owners; verify requirements against the primary publication.",
+      "sourceUrl": "https://www.nist.gov/news-events/news/2026/11/self-employed-solopreneur-nist-has-cybersecurity-guide-just-you",
+      "functions": [
+        "Compliance",
+        "IT/Sec"
+      ],
+      "controls": [
+        "NIST CSF 2.0",
+        "ISO/IEC 27001:2022"
+      ]
+    },
+    {
+      "id": "sg-mas-outsourcing",
+      "date": "2026-11-01",
+      "jurisdiction": "SG",
+      "regulator": "MAS",
+      "domain": "Data",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "Elevated",
+      "provenance": "Official Regulator",
+      "title": "Outsourcing and third-party data risk oversight",
+      "summary": "MAS outsourcing guidance emphasises due diligence, contractual safeguards, audit access and ongoing oversight of service providers.",
+      "whyItMatters": "Refresh material outsourcing registers and ensure cloud and claims vendors meet access, resilience and data protection expectations.",
+      "sourceUrl": "https://www.mas.gov.sg/regulation/guidelines/guidelines-on-outsourcing",
+      "functions": [
+        "IT/Sec",
+        "Compliance",
+        "Claims"
+      ],
+      "controls": [
+        "ISO/IEC 27001:2022",
+        "NIST CSF 2.0: Govern"
+      ]
+    },
+    {
+      "id": "my-nacsa-cyber",
+      "date": "2026-10-30",
+      "jurisdiction": "MY",
+      "regulator": "NACSA",
+      "domain": "Cybersecurity",
+      "lifecycle": "Inspection / Enforcement Signal",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "National cyber incident readiness and critical infrastructure",
+      "summary": "Malaysia’s national cybersecurity direction raises the importance of incident preparedness and coordinated escalation across critical sectors.",
+      "whyItMatters": "Confirm incident playbooks account for local reporting channels and dependencies on critical suppliers.",
+      "sourceUrl": "https://www.nacsa.gov.my/",
+      "functions": [
+        "IT/Sec",
+        "Compliance",
+        "Board"
+      ],
+      "controls": [
+        "NIST CSF 2.0: Respond, Recover",
+        "ISO/IEC 27001:2022"
+      ]
+    },
+    {
+      "id": "nist-csf",
+      "date": "2026-10-29",
+      "jurisdiction": "GLOBAL",
+      "regulator": "NIST",
+      "domain": "Cybersecurity",
+      "lifecycle": "Best Practice Standard",
+      "severity": "Elevated",
+      "provenance": "Official Regulator",
+      "title": "NIST Cybersecurity Framework 2.0: governance-led cyber risk",
+      "summary": "CSF 2.0 adds a Govern function and provides a flexible taxonomy for managing and communicating cybersecurity risk.",
+      "whyItMatters": "Use a common control language to connect board-level cyber oversight with local regulatory obligations and assurance.",
+      "sourceUrl": "https://www.nist.gov/cyberframework",
+      "functions": [
+        "IT/Sec",
+        "Compliance",
+        "Board"
+      ],
+      "controls": [
+        "NIST CSF 2.0"
+      ],
+      "benchmarkMarkets": [
+        "HK",
+        "CN",
+        "SG",
+        "TH",
+        "MY"
+      ]
+    },
+    {
+      "id": "cn-data-security",
+      "date": "2026-10-27",
+      "jurisdiction": "CN",
+      "regulator": "CAC",
+      "domain": "Data",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "Data Security Law: classification and lifecycle management",
+      "summary": "The Data Security Law establishes data security and classification obligations that complement personal information protections.",
+      "whyItMatters": "Coordinate data classification, access controls and local retention practices across business and technology teams.",
+      "sourceUrl": "https://www.gov.cn/xinwen/2021-06/11/content_5616919.htm",
+      "functions": [
+        "IT/Sec",
+        "Compliance",
+        "Board"
+      ],
+      "controls": [
+        "NIST CSF 2.0: Govern, Protect",
+        "ISO/IEC 27001:2022"
+      ]
+    },
+    {
+      "id": "th-pdpc-transfers",
+      "date": "2026-10-25",
+      "jurisdiction": "TH",
+      "regulator": "PDPC",
+      "domain": "Data",
+      "lifecycle": "Best Practice Standard",
+      "severity": "Elevated",
+      "provenance": "Official Regulator",
+      "title": "Cross-border transfers and processor accountability",
+      "summary": "Thailand’s PDPA transfer provisions and implementing rules require organisations to consider safeguards when personal data is sent abroad.",
+      "whyItMatters": "Identify receiving jurisdictions, processors and transfer safeguards for regional claims, analytics and cloud services.",
+      "sourceUrl": "https://www.pdpc.or.th/",
+      "functions": [
+        "IT/Sec",
+        "Compliance",
+        "Claims"
+      ],
+      "controls": [
+        "ISO/IEC 27001:2022",
+        "GDPR transfer safeguards"
+      ]
+    },
+    {
+      "id": "hk-insurance-aml",
+      "date": "2026-10-23",
+      "jurisdiction": "HK",
+      "regulator": "IA",
+      "domain": "AML",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "Elevated",
+      "provenance": "Official Regulator",
+      "title": "AML/CFT controls for authorised insurers",
+      "summary": "The IA’s AML/CFT guideline sets risk-based expectations for customer due diligence, ongoing monitoring and suspicious transaction reporting.",
+      "whyItMatters": "Test that customer risk ratings, beneficial ownership checks and monitoring remain proportionate to product and distribution risks.",
+      "sourceUrl": "https://www.ia.org.hk/en/legislative_framework/guidelines.html",
+      "functions": [
+        "Compliance",
+        "Underwriting",
+        "Claims"
+      ],
+      "controls": [
+        "FATF Recommendations 10, 20"
+      ]
+    },
+    {
+      "id": "sg-mas-aml",
+      "date": "2026-10-21",
+      "jurisdiction": "SG",
+      "regulator": "MAS",
+      "domain": "AML",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "AML/CFT requirements for life insurers",
+      "summary": "MAS Notice 314 and related guidance address customer due diligence, ongoing monitoring and suspicious transaction reporting for life insurers.",
+      "whyItMatters": "Check controls across onboarding, premium payments, beneficiaries and policy surrender against current customer risk profiles.",
+      "sourceUrl": "https://www.mas.gov.sg/regulation/notices/notice-314-prevention-of-money-laundering-and-countering-the-financing-of-terrorism---life-insurers",
+      "functions": [
+        "Compliance",
+        "Underwriting",
+        "Claims"
+      ],
+      "controls": [
+        "FATF Recommendations 10, 20"
+      ]
+    },
+    {
+      "id": "my-bnm-aml",
+      "date": "2026-10-19",
+      "jurisdiction": "MY",
+      "regulator": "BNM",
+      "domain": "AML",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "AML/CFT and targeted financial sanctions controls",
+      "summary": "BNM policy documents require financial institutions to apply risk-based customer due diligence and controls for suspicious activity and sanctions.",
+      "whyItMatters": "Validate screening coverage, beneficial ownership checks and escalation for higher-risk life products and distribution channels.",
+      "sourceUrl": "https://www.bnm.gov.my/financial-sector-policy-documents",
+      "functions": [
+        "Compliance",
+        "Underwriting",
+        "Claims"
+      ],
+      "controls": [
+        "FATF Recommendations 10, 20, 6"
+      ]
+    },
+    {
+      "id": "ia-is-ai",
+      "date": "2026-10-17",
+      "jurisdiction": "GLOBAL",
+      "regulator": "IAIS",
+      "domain": "AI",
+      "lifecycle": "Best Practice Standard",
+      "severity": "Elevated",
+      "provenance": "Official Regulator",
+      "title": "IAIS application paper on the supervision of AI",
+      "summary": "IAIS guidance considers supervisory issues arising from insurers’ use of AI, including governance, fairness, transparency and accountability.",
+      "whyItMatters": "A sector-specific reference point for translating general AI principles into insurance governance and control design.",
+      "sourceUrl": "https://www.iais.org/activities-topics/financial-inclusion-and-fintech/",
+      "functions": [
+        "Underwriting",
+        "Claims",
+        "Compliance",
+        "Board"
+      ],
+      "controls": [
+        "IAIS Application Paper on AI",
+        "NIST AI RMF"
+      ],
+      "benchmarkMarkets": [
+        "HK",
+        "CN",
+        "SG",
+        "TH",
+        "MY"
+      ]
+    },
+    {
+      "id": "fatf-beneficial-ownership",
+      "date": "2026-10-11",
+      "jurisdiction": "GLOBAL",
+      "regulator": "FATF",
+      "domain": "AML",
+      "lifecycle": "Best Practice Standard",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "FATF standards: beneficial ownership and risk-based controls",
+      "summary": "FATF recommendations provide an international baseline for customer due diligence, beneficial ownership transparency and suspicious transaction reporting.",
+      "whyItMatters": "Benchmark customer and intermediary due diligence against evolving international standards and local implementation.",
+      "sourceUrl": "https://www.fatf-gafi.org/en/topics/fatf-recommendations.html",
+      "functions": [
+        "Compliance",
+        "Underwriting",
+        "Claims"
+      ],
+      "controls": [
+        "FATF Recommendations 10, 20, 24"
+      ],
+      "benchmarkMarkets": [
+        "HK",
+        "CN",
+        "SG",
+        "TH",
+        "MY"
+      ]
+    },
+    {
+      "id": "iso-42001",
+      "date": "2026-10-02",
+      "jurisdiction": "GLOBAL",
+      "regulator": "ISO/IEC",
+      "domain": "AI",
+      "lifecycle": "Best Practice Standard",
+      "severity": "Elevated",
+      "provenance": "Official Regulator",
+      "title": "ISO/IEC 42001 AI management system standard",
+      "summary": "ISO/IEC 42001 specifies requirements for establishing and continually improving an AI management system within an organisation.",
+      "whyItMatters": "Consider it as an auditable management-system reference that complements, but does not replace, legal obligations.",
+      "sourceUrl": "https://www.iso.org/standard/81230.html",
+      "functions": [
+        "Underwriting",
+        "Claims",
+        "IT/Sec",
+        "Board"
+      ],
+      "controls": [
+        "ISO/IEC 42001",
+        "NIST AI RMF"
+      ],
+      "benchmarkMarkets": [
+        "HK",
+        "SG",
+        "MY"
+      ]
+    }
+  ]
+}
