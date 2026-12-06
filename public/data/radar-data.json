@@ -1,7 +1,114 @@
 {
-  "lastSynced": "2026-12-05T13:54:50.013Z",
-  "sourcesChecked": 3,
+  "lastSynced": "2026-12-06T00:12:33.288Z",
+  "sourcesChecked": 4,
   "entries": [
+    {
+      "id": "feed-b9dc922a092fc98282ef",
+      "date": "2026-12-06",
+      "jurisdiction": "GLOBAL",
+      "regulator": "FCA",
+      "domain": "AML",
+      "lifecycle": "Inspection / Enforcement Signal",
+      "severity": "Critical",
+      "provenance": "Official Regulator",
+      "title": "Litigation funding: access to justice does not justify breaking the law",
+      "summary": "Yesterday, we explained that we had identified weaknesses in the claims management market.Those weaknesses are being exploited through widespread poor practice and in some instances suspected criminality.Third-party litigation funding (litigation funding) provides the financial means for claims management and law firms to bring claims on behalf of others. The UK is a major global litigation centre with a highly respected legal profession and courts system. Legal services are an important source ",
+      "whyItMatters": "Assess applicability to local insurance entities, affected customer journeys and control owners; verify requirements against the primary publication.",
+      "sourceUrl": "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law",
+      "functions": [
+        "Compliance",
+        "IT/Sec"
+      ],
+      "controls": [
+        "FATF Recommendations"
+      ]
+    },
+    {
+      "id": "feed-263f0df77440eccdcb4a",
+      "date": "2026-12-06",
+      "jurisdiction": "GLOBAL",
+      "regulator": "FCA",
+      "domain": "AML",
+      "lifecycle": "Inspection / Enforcement Signal",
+      "severity": "Critical",
+      "provenance": "Official Regulator",
+      "title": "Rapid growth exposes weaknesses and significant poor practices in the claims management market",
+      "summary": "A rapid expansion of claims management activity since 2024, fuelled by significantly increased sums of funding and online marketing, has exposed weaknesses in the market. These weaknesses have been exploited through widespread poor practice, undermining effective competition and the integrity of the market, an interim review by the FCA has found.Motor finance claims firms had, on average, funding facilities 59 times their annual revenue, creating strong incentives to pursue high volumes of claim",
+      "whyItMatters": "Assess applicability to local insurance entities, affected customer journeys and control owners; verify requirements against the primary publication.",
+      "sourceUrl": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
+      "functions": [
+        "Compliance",
+        "IT/Sec"
+      ],
+      "controls": [
+        "FATF Recommendations"
+      ]
+    },
+    {
+      "id": "feed-296bfb112d47fd1671e2",
+      "date": "2026-12-06",
+      "jurisdiction": "GLOBAL",
+      "regulator": "FCA",
+      "domain": "AML",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "Elevated",
+      "provenance": "Official Regulator",
+      "title": "Bank Sepah International Plc intention to enter administration",
+      "summary": "We note Bank Sepah's intention to petition the court to enter administration. We note further the statement from the Bank of England and Prudential Regulation Authority (PRA) that they are minded not to object.Following the application of UN sanctions on 28 September 2025, UK sanctions were reintroduced for Sepah on 1 October 2025.Sepah remains authorised by the PRA and the FCA.The Bank of England published further information in its statement.",
+      "whyItMatters": "Assess applicability to local insurance entities, affected customer journeys and control owners; verify requirements against the primary publication.",
+      "sourceUrl": "https://www.fca.org.uk/news/statements/bank-sepah-international-plc-intention-enter-administration",
+      "functions": [
+        "Compliance",
+        "IT/Sec"
+      ],
+      "controls": [
+        "FATF Recommendations"
+      ]
+    },
+    {
+      "id": "feed-fca92ad41e9dcb858151",
+      "date": "2026-12-06",
+      "jurisdiction": "GLOBAL",
+      "regulator": "FCA",
+      "domain": "AI",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "Check the firm before you invest, FCA warns, as AI scams rise",
+      "summary": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows. Reports of investment fraud to Report Fraud that mention suspected use of AI have risen by nearly 400% in a year, up from 193 in 2024/25 to 956 in 2025/26. Investment fraud victims lost an average of £28,188 in 2025/26.Most people feel confident they could spot an AI investment scam, but that confidence is lower when a well-k",
+      "whyItMatters": "Assess applicability to local insurance entities, affected customer journeys and control owners; verify requirements against the primary publication.",
+      "sourceUrl": "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise",
+      "functions": [
+        "Compliance",
+        "IT/Sec"
+      ],
+      "controls": [
+        "NIST AI RMF",
+        "IAIS Application Paper on AI"
+      ]
+    },
+    {
+      "id": "feed-4e1534961d60ea2e2730",
+      "date": "2026-12-06",
+      "jurisdiction": "GLOBAL",
+      "regulator": "FCA",
+      "domain": "AI",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "FCA launches world-first platform giving firms new insight into AI innovation",
+      "summary": "New resource brings together real-world examples of AI adoption across financial services, helping firms identify emerging trends and opportunities. The FCA has launched a world-first AI Spotlight Observatory that provides firms, academics and innovators with a comprehensive view of how AI is being adopted across financial services.Based on practical use cases from more than 200 organisations and spanning 150 areas of activity, the online platform highlights how firms are using AI across the ind",
+      "whyItMatters": "Assess applicability to local insurance entities, affected customer journeys and control owners; verify requirements against the primary publication.",
+      "sourceUrl": "https://www.fca.org.uk/news/press-releases/fca-launches-world-first-platform-giving-firms-new-insight-ai-innovation",
+      "functions": [
+        "Compliance",
+        "IT/Sec"
+      ],
+      "controls": [
+        "NIST AI RMF",
+        "IAIS Application Paper on AI"
+      ]
+    },
     {
       "id": "cn-pipl-cross-border",
       "date": "2026-11-29",
