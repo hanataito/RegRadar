@@ -1,10 +1,10 @@
 {
-  "lastSynced": "2026-12-06T20:40:06.941Z",
+  "lastSynced": "2026-12-07T08:28:14.220Z",
   "sourcesChecked": 4,
   "entries": [
     {
       "id": "feed-b9dc922a092fc98282ef",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "AML",
@@ -25,7 +25,7 @@
     },
     {
       "id": "feed-263f0df77440eccdcb4a",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "AML",
@@ -46,7 +46,7 @@
     },
     {
       "id": "feed-296bfb112d47fd1671e2",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "AML",
@@ -67,7 +67,7 @@
     },
     {
       "id": "feed-fca92ad41e9dcb858151",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "AI",
@@ -89,7 +89,7 @@
     },
     {
       "id": "feed-4e1534961d60ea2e2730",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "AI",
