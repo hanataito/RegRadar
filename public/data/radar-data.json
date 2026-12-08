@@ -1,10 +1,32 @@
 {
-  "lastSynced": "2026-12-07T08:28:14.220Z",
+  "lastSynced": "2026-12-08T02:14:29.113Z",
   "sourcesChecked": 4,
   "entries": [
     {
+      "id": "feed-ca37f934bd72c0c30e6c",
+      "date": "2026-12-08",
+      "jurisdiction": "GLOBAL",
+      "regulator": "FCA",
+      "domain": "Cybersecurity",
+      "lifecycle": "Consultation Draft",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+      "summary": "UK financial markets could take full advantage of tokenisation under a joint roadmap of 18 initiatives set out by the FCA and the Bank of England (The Bank). Tokenisation can make capital markets more efficient and effective and in doing so could help drive UK economic growth. One estimate suggests it could add up to £33 billion a year to UK GDP by 2035, with two-thirds of that gain outside the financial sector. The roadmap builds on the FCA and the Bank’s shared vision for tokenisation, publish",
+      "whyItMatters": "Assess applicability to local insurance entities, affected customer journeys and control owners; verify requirements against the primary publication.",
+      "sourceUrl": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
+      "functions": [
+        "Compliance",
+        "IT/Sec"
+      ],
+      "controls": [
+        "NIST CSF 2.0",
+        "ISO/IEC 27001:2022"
+      ]
+    },
+    {
       "id": "feed-b9dc922a092fc98282ef",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "AML",
@@ -25,7 +47,7 @@
     },
     {
       "id": "feed-263f0df77440eccdcb4a",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "AML",
@@ -46,7 +68,7 @@
     },
     {
       "id": "feed-296bfb112d47fd1671e2",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "AML",
@@ -67,7 +89,7 @@
     },
     {
       "id": "feed-fca92ad41e9dcb858151",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "AI",
@@ -88,18 +110,18 @@
       ]
     },
     {
-      "id": "feed-4e1534961d60ea2e2730",
+      "id": "feed-f6a6a237e700f23e9622",
       "date": "2026-12-07",
       "jurisdiction": "GLOBAL",
-      "regulator": "FCA",
+      "regulator": "Insurance Journal",
       "domain": "AI",
-      "lifecycle": "Binding Guideline / Circular",
-      "severity": "High",
-      "provenance": "Official Regulator",
-      "title": "FCA launches world-first platform giving firms new insight into AI innovation",
-      "summary": "New resource brings together real-world examples of AI adoption across financial services, helping firms identify emerging trends and opportunities. The FCA has launched a world-first AI Spotlight Observatory that provides firms, academics and innovators with a comprehensive view of how AI is being adopted across financial services.Based on practical use cases from more than 200 organisations and spanning 150 areas of activity, the online platform highlights how firms are using AI across the ind",
+      "lifecycle": "Best Practice Standard",
+      "severity": "Low",
+      "provenance": "Verified Regulatory News",
+      "title": "New York Regulator Wants to Know How AI Is Being Used in Financial Services",
+      "summary": "What is the current state of consumer-facing agentic artificial intelligence (AI) deployed by financial services providers, AI developers, and other fintech entities? The New York State Department of Financial Services (DFS) wants to know. Acting Superintendent Kaitlin Asrow last week …",
       "whyItMatters": "Assess applicability to local insurance entities, affected customer journeys and control owners; verify requirements against the primary publication.",
-      "sourceUrl": "https://www.fca.org.uk/news/press-releases/fca-launches-world-first-platform-giving-firms-new-insight-ai-innovation",
+      "sourceUrl": "https://www.insurancejournal.com/news/east/2026/12/07/894803.htm",
       "functions": [
         "Compliance",
         "IT/Sec"
