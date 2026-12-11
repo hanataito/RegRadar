@@ -1,10 +1,10 @@
 {
-  "lastSynced": "2026-12-10T22:59:06.277Z",
+  "lastSynced": "2026-12-11T15:19:35.892Z",
   "sourcesChecked": 4,
   "entries": [
     {
       "id": "feed-ca37f934bd72c0c30e6c",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "Cybersecurity",
@@ -26,7 +26,7 @@
     },
     {
       "id": "feed-b9dc922a092fc98282ef",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "AML",
@@ -47,7 +47,7 @@
     },
     {
       "id": "feed-263f0df77440eccdcb4a",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "AML",
@@ -68,7 +68,7 @@
     },
     {
       "id": "feed-296bfb112d47fd1671e2",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "AML",
@@ -89,7 +89,7 @@
     },
     {
       "id": "feed-fca92ad41e9dcb858151",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "AI",
@@ -107,6 +107,28 @@
       "controls": [
         "NIST AI RMF",
         "IAIS Application Paper on AI"
+      ]
+    },
+    {
+      "id": "feed-6b9b93dd0de143e3cdab",
+      "date": "2026-12-11",
+      "jurisdiction": "GLOBAL",
+      "regulator": "Insurance Journal",
+      "domain": "Data",
+      "lifecycle": "Best Practice Standard",
+      "severity": "Elevated",
+      "provenance": "Verified Regulatory News",
+      "title": "Viewpoint: California’s New Insurance Privacy Law – A To-Do List for Insurers, Producers",
+      "summary": "For most of the past decade, California insurers and agencies have had less reason than businesses in many other industries to worry about the California Consumer Privacy Act. Personal information collected under the federal Gramm-Leach-Bliley Act was largely exempt, and …",
+      "whyItMatters": "Assess applicability to local insurance entities, affected customer journeys and control owners; verify requirements against the primary publication.",
+      "sourceUrl": "https://www.insurancejournal.com/news/west/2026/12/11/895049.htm",
+      "functions": [
+        "Compliance",
+        "IT/Sec"
+      ],
+      "controls": [
+        "NIST CSF 2.0",
+        "ISO/IEC 27001:2022"
       ]
     },
     {
