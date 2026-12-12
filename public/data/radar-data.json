@@ -1,10 +1,10 @@
 {
-  "lastSynced": "2026-12-11T15:19:35.892Z",
+  "lastSynced": "2026-12-12T09:43:06.679Z",
   "sourcesChecked": 4,
   "entries": [
     {
       "id": "feed-ca37f934bd72c0c30e6c",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "Cybersecurity",
@@ -26,7 +26,7 @@
     },
     {
       "id": "feed-b9dc922a092fc98282ef",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "AML",
@@ -47,7 +47,7 @@
     },
     {
       "id": "feed-263f0df77440eccdcb4a",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "AML",
@@ -68,7 +68,7 @@
     },
     {
       "id": "feed-296bfb112d47fd1671e2",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "AML",
@@ -89,7 +89,7 @@
     },
     {
       "id": "feed-fca92ad41e9dcb858151",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "AI",
