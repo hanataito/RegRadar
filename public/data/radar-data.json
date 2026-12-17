@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-17T06:01:58.136Z",
+  "lastSynced": "2026-12-17T13:20:33.585Z",
   "sourcesChecked": 4,
   "entries": [
     {
@@ -85,28 +85,6 @@
       ],
       "controls": [
         "FATF Recommendations"
-      ]
-    },
-    {
-      "id": "feed-fca92ad41e9dcb858151",
-      "date": "2026-12-17",
-      "jurisdiction": "GLOBAL",
-      "regulator": "FCA",
-      "domain": "AI",
-      "lifecycle": "Binding Guideline / Circular",
-      "severity": "High",
-      "provenance": "Official Regulator",
-      "title": "Check the firm before you invest, FCA warns, as AI scams rise",
-      "summary": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows. Reports of investment fraud to Report Fraud that mention suspected use of AI have risen by nearly 400% in a year, up from 193 in 2024/25 to 956 in 2025/26. Investment fraud victims lost an average of £28,188 in 2025/26.Most people feel confident they could spot an AI investment scam, but that confidence is lower when a well-k",
-      "whyItMatters": "Assess applicability to local insurance entities, affected customer journeys and control owners; verify requirements against the primary publication.",
-      "sourceUrl": "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise",
-      "functions": [
-        "Compliance",
-        "IT/Sec"
-      ],
-      "controls": [
-        "NIST AI RMF",
-        "IAIS Application Paper on AI"
       ]
     },
     {
