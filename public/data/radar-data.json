@@ -1,10 +1,10 @@
 {
-  "lastSynced": "2026-12-19T21:27:04.571Z",
+  "lastSynced": "2026-12-20T05:13:54.283Z",
   "sourcesChecked": 4,
   "entries": [
     {
       "id": "feed-ca37f934bd72c0c30e6c",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "Cybersecurity",
@@ -26,7 +26,7 @@
     },
     {
       "id": "feed-b9dc922a092fc98282ef",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "AML",
@@ -47,7 +47,7 @@
     },
     {
       "id": "feed-263f0df77440eccdcb4a",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "jurisdiction": "GLOBAL",
       "regulator": "FCA",
       "domain": "AML",
