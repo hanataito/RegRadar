@@ -1,7 +1,49 @@
 {
-  "lastSynced": "2026-12-22T00:45:15.808Z",
+  "lastSynced": "2026-12-22T14:16:20.832Z",
   "sourcesChecked": 4,
   "entries": [
+    {
+      "id": "feed-4fd8b852f4aaea552314",
+      "date": "2026-12-22",
+      "jurisdiction": "GLOBAL",
+      "regulator": "FCA",
+      "domain": "AML",
+      "lifecycle": "Inspection / Enforcement Signal",
+      "severity": "High",
+      "provenance": "Official Regulator",
+      "title": "Raymond Fieldhouse pleads guilty to laundering money stolen from over 100 scam victims",
+      "summary": "Raymond Fieldhouse has pleaded guilty to laundering around £1.4m in criminal funds from a series of investment frauds, following a prosecution brought by the FCA. Between 2017 and 2018, Mr Fieldhouse opened 6 company bank accounts where money from unsuspecting investors was received, transferred and disguised as part of an international organised crime group operation.More than 100 investors were deceived into transferring money into supposedly legitimate investment opportunities. The schemes we",
+      "whyItMatters": "Assess applicability to local insurance entities, affected customer journeys and control owners; verify requirements against the primary publication.",
+      "sourceUrl": "https://www.fca.org.uk/news/press-releases/raymond-fieldhouse-pleads-guilty-laundering-money-stolen-over-100-scam-victims",
+      "functions": [
+        "Compliance",
+        "IT/Sec"
+      ],
+      "controls": [
+        "FATF Recommendations"
+      ]
+    },
+    {
+      "id": "feed-47c619f3c7b32c724af6",
+      "date": "2026-12-22",
+      "jurisdiction": "GLOBAL",
+      "regulator": "FCA",
+      "domain": "AML",
+      "lifecycle": "Binding Guideline / Circular",
+      "severity": "Elevated",
+      "provenance": "Official Regulator",
+      "title": "Persia International Bank Plc intention to enter administration",
+      "summary": "Persia International Bank plc (PIB) has notified the Bank of England and the Prudential Regulation Authority (PRA) of its intention to make an application to the court for an order to enter administration.PIB is a UK subsidiary. It is jointly owned by Bank Mellat and Bank Tejarat. It has been subject to UK sanctions since 29 September 2025. These include restrictions on its assets.Should the High Court place PIB into insolvency, we will work closely with the joint administrator, the PRA and the ",
+      "whyItMatters": "Assess applicability to local insurance entities, affected customer journeys and control owners; verify requirements against the primary publication.",
+      "sourceUrl": "https://www.fca.org.uk/news/statements/persia-international-bank-plc-intention-enter-administration",
+      "functions": [
+        "Compliance",
+        "IT/Sec"
+      ],
+      "controls": [
+        "FATF Recommendations"
+      ]
+    },
     {
       "id": "feed-ca37f934bd72c0c30e6c",
       "date": "2026-12-22",
